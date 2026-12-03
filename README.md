@@ -2,7 +2,7 @@
 
 Exibe a coluna nativa de **numeração da camisa** (`Camisa`) na aba **Informações** da tela principal (`Dashboard`), carregado pelo **GoFoot Mod Loader** (`IGoFootMod`).
 
-Compatibilidade testada: **GoFoot 0.5.0** (`minGameVersion`: `0.3.0`).
+Compatibilidade testada: **GoFoot 0.5.1** (`minGameVersion`: `0.3.0`).
 
 ## O que muda
 - Adiciona a coluna **Camisa** (ícone nativo da camisa) na aba **Informações**:
