@@ -2,7 +2,7 @@
 
 Exibe a coluna nativa de **numeração da camisa** (`Camisa`) na aba **Informações** da tela principal (`Dashboard`), carregado pelo **GoFoot Mod Loader** (`IGoFootMod`).
 
-Compatibilidade testada: **GoFoot 0.5.1** (`minGameVersion`: `0.3.0`).
+Compatibilidade testada: **GoFoot 0.6.1** (`minGameVersion`: `0.3.0`).
 
 ## O que muda
 - Adiciona a coluna **Camisa** (ícone nativo da camisa) na aba **Informações**:
@@ -13,7 +13,7 @@ Compatibilidade testada: **GoFoot 0.5.1** (`minGameVersion`: `0.3.0`).
 - **Hot-attach:** ao injetar com o jogo já aberto no Dashboard, a tabela atualiza na hora.
 
 ## Como usar (via GoFoot Mod Loader)
-Nas propriedades do **GoFoot Playtest** na Steam → **Opções de Inicialização**:
+Nas propriedades do **GoFoot** na Steam → **Opções de Inicialização**:
 ```bat
 "D:\dev\jogos\GoFoot\mods\gofoot-mod-loader\dist\GoFootLoader.exe" --launch %command%
 ```
