@@ -4,10 +4,10 @@ Exibe a coluna nativa de **numeração da camisa** (`Camisa`) na aba **Informaç
 
 | Propriedade | Valor |
 |---|---|
-| Versão do mod | `1.0.1` |
+| Versão do mod | `1.0.2` |
 | GoFoot Mod Loader mínimo | `1.0.0` |
 | GoFoot mínimo | `0.3.0` |
-| Testado no GoFoot | `0.6.1` |
+| Testado no GoFoot | `0.6.2` |
 | Sessões online | Sim (`allowOnline: true` — alteração puramente visual/UI) |
 
 ## O que muda
